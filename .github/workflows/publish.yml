@@ -30,7 +30,7 @@ jobs:
           package-manager-cache: false
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --no-fund --no-audit
 
       - name: Run build
         run: npm run build
